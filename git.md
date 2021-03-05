@@ -59,4 +59,4 @@ $ git push origin [branch名稱]
 
 
 ### 參考資料
-1. [ 新手專用的git常用指令](https://ithelp.ithome.com.tw/articles/10156301).
+[ 新手專用的git常用指令](https://ithelp.ithome.com.tw/articles/10156301).
