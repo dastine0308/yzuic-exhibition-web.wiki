@@ -1,5 +1,3 @@
-# git 
-
 ### 用 SSH 金鑰下載 Repository 
 ##### 一般只有第一次會使 clone 載下整個 Repository, 後來一般都使用 pull 較節約效能
 ```
