@@ -9,7 +9,7 @@ $ git clone <SSH 網址>
 $ git branch <branch名字>
 ```
 
-### 切換branch
+### 切換 branch
 ```
 $ git checkout <branch名字>
 ```
@@ -22,12 +22,12 @@ $ git pull
 ```
 or
 ```
-$ git pull origin [branch名稱]
+$ git pull origin <branch名稱>
 ```
 
 ### 在本機端(自己的電腦)把修改的檔案 加入版本控制
 ```
-$ git add [檔案名稱]
+$ git add <檔案名稱>
 
 只加入一個檔案
 ```
@@ -50,11 +50,21 @@ $ git push
 ```
 or
 ```
-$ git push origin [branch名稱]
+$ git push origin <branch名稱>
 
 上傳 branch
 ```
 
+## 合併分支
+### 切換 branch
+```
+$ git checkout <合併目的地的分支>
+```
+
+### 執行 git merge
+```
+$ git merge <要合併的 branch 名稱>
+```
 
 
 
