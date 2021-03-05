@@ -279,12 +279,13 @@
         <strong>一般只有第一次載下整個Repository使用Clone, 後來一般都使用pull較節約效能</strong>
       </p>
     </blockquote>
+<p>
+      <br/>
+    </p>
     <h3>參考資料:</h3>
     <p style="margin-left: 30.0px;">1.<a href="https://git-scm.com/book/zh-tw/v2/%25E4%25BD%25BF%25E7%2594%25A8-Git-%25E5%2588%2586%25E6%2594%25AF-%25E5%2588%2586%25E6%2594%25AF%25E5%2592%258C%25E5%2590%2588%25E4%25BD%25B5%25E7%259A%2584%25E5%259F%25BA%25E6%259C%25AC%25E7%2594%25A8%25E6%25B3%2595">使用-Git-分支-分支和合併的基本用法</a>
     </p>
     <p style="margin-left: 30.0px;">2. <a href="https://ithelp.ithome.com.tw/articles/10156301">新手專用的git常用指令</a>
-    </p>
-    <p style="margin-left: 30.0px;">3. <a href="https://kingofamani.gitbooks.io/git-teach/content/chapter_5/remote_branch.html">遠端多人合作開發－單分支</a>
     </p>
     <p>
       <br/>
