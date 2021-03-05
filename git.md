@@ -59,5 +59,4 @@ $ git push origin [branch名稱]
 
 
 ### 參考資料
-See [ 使用-Git-分支-分支和合併的基本用法](https://git-scm.com/book/zh-tw/v2).
 See [ 新手專用的git常用指令](https://ithelp.ithome.com.tw/articles/10156301).
