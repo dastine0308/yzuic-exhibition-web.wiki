@@ -284,8 +284,7 @@
     </p>
     <p style="margin-left: 30.0px;">2. <a href="https://ithelp.ithome.com.tw/articles/10156301">新手專用的git常用指令</a>
     </p>
-    <p style="margin-left: 30.0px;">
-      <br/>
+    <p style="margin-left: 30.0px;">3. <a href="https://kingofamani.gitbooks.io/git-teach/content/chapter_5/remote_branch.html">遠端多人合作開發－單分支</a>
     </p>
     <p>
       <br/>
